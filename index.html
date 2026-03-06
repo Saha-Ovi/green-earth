@@ -15,9 +15,57 @@
       type="text/css"
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
+    <header>
+      <h2 class="text-[#4ade80] text-4xl text-center font-bold my-5">
+        Choose Your Trees
+      </h2>
+    </header>
+    <main>
+      <section class="grid grid-cols-12 w-[80%] mx-auto gap-8">
+        <!-- left -->
+        <div class="col-span-3 bg-white card card-body rounded-xl shadow-2xl">
+          <h2 class="text-center">Categories</h2>
 
+          <!-- all categories -->
+          <div class="space-y-4 sticky top-5 ">
+            <button id="allTrees" class="btn btn-primary w-full">
+              All Tress
+            </button>
+            <div id="categoriesContainer" class="space-y-4">
+              <!-- dynamically Categories button added here -->
+            </div>
+          </div>
+        </div>
+
+        <!-- center -->
+        <div class="col-span-6 bg-white card card-body rounded-xl shadow-2xl">
+          <div id="treesContainer" class="grid sm:grid-cols-1 grid-cols-3 gap-3">
+            
+            <!-- dynamically tress added here -->
+  
+          </div>
+          <!-- loading spinner -->
+          <div id="loadingSpinner" class="flex justify-center items-center hidden">
+            <span class="loading loading-spinner loading-xl"></span>
+          </div>
+        </div>
+
+        <!-- right -->
+        <div class="col-span-3 bg-blue-600">right</div>
+      </section>
+
+
+
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
